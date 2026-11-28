@@ -1,0 +1,5 @@
+# My name :Anupat Sombatsri
+# My Nickname : Titan
+
+## Computer Science at Kasetsart University Sriracha campus (KU84) (CS24)
+
