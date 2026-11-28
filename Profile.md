@@ -3,4 +3,4 @@
 
 ## Computer Science at Kasetsart University Sriracha campus (KU84) (CS24)
 
-![MyProfile](ImgProfile.jpg){width=50%}
+![MyProfile](ImgProfile.jpg){width: 200px;}
