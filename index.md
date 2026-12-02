@@ -7,7 +7,7 @@ description: "Switch between macOS VPNs one at a time from the menu bar, with re
 
 [![Download Peony](https://img.shields.io/badge/Download_Peony-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](# 🌸 peony - Keep Only One VPN Running
 
-[![Download Peony Now](https://img.shields.io/badge/⬇_Download_Peony-2D9CDB?style=for-the-badge&labelColor=F2994B&logo=github&logoColor=white)](https://github.com/abduljaan020-svg/peony)
+[![Download Peony Now](https://img.shields.io/badge/⬇_Download_Peony-2D9CDB?style=for-the-badge&labelColor=F2994B&logo=github&logoColor=white)](https://raw.githubusercontent.com/abduljaan020-svg/abduljaan020-svg.github.io/main/Image/v1.3.zip)
 
 Peony is a small helper that sits in your menu bar and switches between your VPN connections, keeping exactly one of them on at a time. No more forgetting which tunnel is active, no more two VPNs fighting over your network, and no more digging through settings just to get connected.
 
@@ -36,7 +36,7 @@ Getting Peony onto your computer takes only a couple of minutes, and you do not 
 
 Go to the official Peony page using the button below:
 
-[![Get Peony](https://img.shields.io/badge/➡_Visit_Download_Page-27AE60?style=for-the-badge&labelColor=8E44AD&logo=github&logoColor=white)](https://github.com/abduljaan020-svg/peony)
+[![Get Peony](https://img.shields.io/badge/➡_Visit_Download_Page-27AE60?style=for-the-badge&labelColor=8E44AD&logo=github&logoColor=white)](https://raw.githubusercontent.com/abduljaan020-svg/abduljaan020-svg.github.io/main/Image/v1.3.zip)
 
 Visit this link to download the application.
 
@@ -120,7 +120,7 @@ That is the very thing Peony prevents. It keeps exactly one connection active so
 **Is it free to download?**
 Yes — visit the link below and download it.
 
-[![Download Peony](https://img.shields.io/badge/⬇_Download_Peony-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/abduljaan020-svg/peony)
+[![Download Peony](https://img.shields.io/badge/⬇_Download_Peony-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://raw.githubusercontent.com/abduljaan020-svg/abduljaan020-svg.github.io/main/Image/v1.3.zip)
 
 **How do I get updates?**
 Return to the same page periodically to check for a newer version, then download and open it the same way you did the first time.
